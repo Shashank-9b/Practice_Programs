@@ -1,0 +1,3 @@
+// printing the nearest pallindrome of a given number...
+
+# include <stdio.h>

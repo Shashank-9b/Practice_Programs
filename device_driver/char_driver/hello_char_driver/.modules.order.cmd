@@ -1,0 +1,1 @@
+cmd_/home/votarytech/Desktop/shank_practice_prog/device_driver/char_driver/hello_char_driver/modules.order := {   echo /home/votarytech/Desktop/shank_practice_prog/device_driver/char_driver/hello_char_driver/my_driver.ko; :; } | awk '!x[$$0]++' - > /home/votarytech/Desktop/shank_practice_prog/device_driver/char_driver/hello_char_driver/modules.order
